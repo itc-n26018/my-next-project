@@ -9,11 +9,14 @@ export default function Footer() {
                         <a href="/news">ニュース</a>
                     </li>
                     <li className={styles.item}>
+                        <a href="/member">メンバー</a>
+                    </li>
+                    <li className={styles.item}>
                         <a href="/contact">お問い合わせ</a>
                     </li>
                 </ul>
             </nav>
             <p className={styles.cr}>&copy; SIMPLE. ALl Rights Reversed 2024</p>
         </footer>
-    )
+    );
 }
